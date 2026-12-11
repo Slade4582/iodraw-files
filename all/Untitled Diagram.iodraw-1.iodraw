@@ -25,13 +25,13 @@
         <mxCell id="tivJOCnEk-WmoxQmeeKA-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-2" target="tivJOCnEk-WmoxQmeeKA-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-2" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;配套分包供应商1：内部小家具加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-2" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;配套分包供应商1：&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;内部小家具加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="380" y="80" width="220" height="60" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-3" target="tivJOCnEk-WmoxQmeeKA-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-3" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;配套分包供应商2：五金配件套装制作&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-3" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;配套分包供应商2：&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;五金配件套装制作&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="380" y="180" width="220" height="60" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-4" target="tivJOCnEk-WmoxQmeeKA-12">
