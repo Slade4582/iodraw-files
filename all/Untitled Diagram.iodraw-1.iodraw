@@ -4,67 +4,67 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-2">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-3">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-4">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-5">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-6">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-1" value="G公司订单需求&amp;amp;产品图纸标准输出" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-1" value="G公司订单需求&amp;amp;产品图纸标准输出" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="30" y="280" width="230" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-2" target="tivJOCnEk-WmoxQmeeKA-12">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-2" target="tivJOCnEk-WmoxQmeeKA-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-2" value="&lt;div&gt;配套分包供应商1：内部小家具加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-2" value="&lt;div style=&quot;font-size: 12px;&quot;&gt;配套分包供应商1：内部小家具加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="380" y="80" width="220" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-3" target="tivJOCnEk-WmoxQmeeKA-12">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-3" target="tivJOCnEk-WmoxQmeeKA-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-3" value="&lt;div&gt;配套分包供应商2：五金配件套装制作&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-3" value="&lt;div style=&quot;font-size: 12px;&quot;&gt;配套分包供应商2：五金配件套装制作&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="380" y="180" width="220" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-4" target="tivJOCnEk-WmoxQmeeKA-12">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-4" target="tivJOCnEk-WmoxQmeeKA-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-4" value="&lt;div&gt;配套分包供应商3：涂装等非标工序&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-4" value="&lt;div style=&quot;font-size: 12px;&quot;&gt;配套分包供应商3：涂装等非标工序&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="380" y="280" width="220" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-5" target="tivJOCnEk-WmoxQmeeKA-12">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-5" target="tivJOCnEk-WmoxQmeeKA-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-5" value="其他配套小微供应商：其余拆分零部件" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-5" value="其他配套小微供应商：其余拆分零部件" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="380" y="380" width="220" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-6" target="tivJOCnEk-WmoxQmeeKA-12">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-6" target="tivJOCnEk-WmoxQmeeKA-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-6" value="&lt;div&gt;主厂：核心主体结构加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-6" value="&lt;div style=&quot;font-size: 12px;&quot;&gt;主厂：核心主体结构加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="380" y="490" width="220" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-12" target="tivJOCnEk-WmoxQmeeKA-20">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-12" target="tivJOCnEk-WmoxQmeeKA-20">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-12" value="零部件汇总至主厂" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-12" value="零部件汇总至主厂" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="691" y="280" width="230" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-20" target="tivJOCnEk-WmoxQmeeKA-21">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=12;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-20" target="tivJOCnEk-WmoxQmeeKA-21">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-20" value="主厂总装、成品检验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-20" value="主厂总装、成品检验" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="971" y="280" width="200" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="tivJOCnEk-WmoxQmeeKA-21" value="成品交付至G公司" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-21" value="成品交付至G公司" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="1221" y="280" width="200" height="60" as="geometry" />
         </mxCell>
       </root>
