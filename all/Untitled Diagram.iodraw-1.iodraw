@@ -20,7 +20,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-1" value="G公司订单需求&amp;amp;产品图纸标准输出" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="160" y="280" width="120" height="60" as="geometry" />
+          <mxGeometry x="50" y="280" width="230" height="60" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-2" value="&lt;div&gt;配套分包供应商1：内部小家具加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="80" width="220" height="60" as="geometry" />
@@ -36,6 +36,9 @@
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-6" value="&lt;div&gt;主厂：核心主体结构加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="490" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-12" value="G公司订单需求&amp;amp;产品图纸标准输出" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="290" width="230" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
