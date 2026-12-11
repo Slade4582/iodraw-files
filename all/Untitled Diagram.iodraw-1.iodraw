@@ -62,10 +62,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-20" value="主厂总装、成品检验" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="920" y="280" width="159" height="60" as="geometry" />
+          <mxGeometry x="890" y="280" width="159" height="60" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-21" value="成品交付至G公司" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="1150" y="280" width="159" height="60" as="geometry" />
+          <mxGeometry x="1100" y="280" width="159" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
