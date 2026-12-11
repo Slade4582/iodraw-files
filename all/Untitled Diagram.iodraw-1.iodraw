@@ -46,11 +46,17 @@
         <mxCell id="tivJOCnEk-WmoxQmeeKA-5" value="其他配套小微供应商：其余拆分零部件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="380" width="220" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-6" target="tivJOCnEk-WmoxQmeeKA-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-6" value="&lt;div&gt;主厂：核心主体结构加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="490" width="220" height="60" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-12" value="零部件汇总至主厂" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="670" y="280" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-20" value="零部件汇总至主厂" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="290" width="230" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
