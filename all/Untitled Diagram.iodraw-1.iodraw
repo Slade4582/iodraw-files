@@ -67,6 +67,9 @@
         <mxCell id="tivJOCnEk-WmoxQmeeKA-21" value="成品交付至G公司" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="1060" y="280" width="159" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-24" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="700" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
