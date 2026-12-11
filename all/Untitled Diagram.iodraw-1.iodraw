@@ -34,8 +34,14 @@
         <mxCell id="tivJOCnEk-WmoxQmeeKA-3" value="&lt;div&gt;配套分包供应商2：五金配件套装制作&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="180" width="220" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-4" target="tivJOCnEk-WmoxQmeeKA-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-4" value="&lt;div&gt;配套分包供应商3：涂装等非标工序&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="280" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="tivJOCnEk-WmoxQmeeKA-5" target="tivJOCnEk-WmoxQmeeKA-12">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tivJOCnEk-WmoxQmeeKA-5" value="其他配套小微供应商：其余拆分零部件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="380" width="220" height="60" as="geometry" />
