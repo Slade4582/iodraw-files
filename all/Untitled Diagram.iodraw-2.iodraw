@@ -22,7 +22,7 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-2" target="VQa9HlvUjkMTW4Sh-Lix-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-2" value="多家分包供应商：&lt;div style=&quot;font-size: 15px;&quot;&gt;零部件生产&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;（某些工序外包）&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;（如家具、配饰等）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-2" value="关键部件供应商：&lt;div style=&quot;font-size: 15px;&quot;&gt;零部件生产&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;（某些工序外包）&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;（如家具、配饰等）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="90" y="220" width="150" height="80" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-3" target="VQa9HlvUjkMTW4Sh-Lix-6">
