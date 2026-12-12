@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.5.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
   <diagram name="Page-1" id="OdCCEKx2HvmoLcERLzKt">
-    <mxGraphModel dx="681" dy="469" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1193" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -16,7 +16,7 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-1" target="VQa9HlvUjkMTW4Sh-Lix-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-1" value="G公司：&lt;div&gt;输出产品图纸&lt;br&gt;&amp;amp;下达生产任务&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-1" value="G公司：&lt;div&gt;输出产品图纸&lt;br&gt;下达生产任务&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="320" y="70" width="200" height="70" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-2" target="VQa9HlvUjkMTW4Sh-Lix-5">
