@@ -208,7 +208,7 @@
         <mxCell id="7NmTSvr7f7DhTYVn9dGf-33" value="半成品齐套核验" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="420" width="140" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-34" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-34" value="总装工序" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="580" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="7NmTSvr7f7DhTYVn9dGf-35" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
