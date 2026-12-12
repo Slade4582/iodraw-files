@@ -1,9 +1,72 @@
-<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.5.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17" pages="2">
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.5.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17" pages="3">
   <diagram name="Page-1" id="G1A8abiPsNVPiIakr1yz">
     <mxGraphModel dx="954" dy="657" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-1" target="tivJOCnEk-WmoxQmeeKA-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-1" value="G公司订单需求&amp;amp;&lt;div&gt;产品图纸标准输出&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="80" y="280" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-2" target="tivJOCnEk-WmoxQmeeKA-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-2" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;div&gt;主厂：&lt;/div&gt;&lt;div&gt;核心主体结构加工&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="380" y="80" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-3" target="tivJOCnEk-WmoxQmeeKA-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-3" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;div&gt;配套分包供应商1：&lt;/div&gt;&lt;div&gt;内部小家具加工&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="380" y="180" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-4" target="tivJOCnEk-WmoxQmeeKA-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-4" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;div&gt;配套分包供应商2：&lt;/div&gt;&lt;div&gt;五金配件套装制作&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="380" y="280" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-5" target="tivJOCnEk-WmoxQmeeKA-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-5" value="&lt;div&gt;配套分包供应商3：&lt;/div&gt;&lt;div&gt;涂装等非标工序&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="380" y="380" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-6" target="tivJOCnEk-WmoxQmeeKA-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-6" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;其他配套小微供应商：&lt;div&gt;其余拆分零部件&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="380" y="490" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-12" target="tivJOCnEk-WmoxQmeeKA-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-12" value="零部件汇总至主厂" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="670" y="280" width="159" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" parent="1" source="tivJOCnEk-WmoxQmeeKA-20" target="tivJOCnEk-WmoxQmeeKA-21" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-20" value="主厂总装、成品检验" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="870" y="280" width="159" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tivJOCnEk-WmoxQmeeKA-21" value="成品交付至G公司" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="280" width="159" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
@@ -122,6 +185,14 @@
         <mxCell id="3RCi4173ecHJZYqiDVkL-30" value="供&lt;div style=&quot;font-size: 15px;&quot;&gt;应&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;链&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;管&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;理&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;" parent="1" vertex="1">
           <mxGeometry x="682.5" y="530" width="40" height="110" as="geometry" />
         </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Ax9IePilQcvTciItle-I" name="Page-3">
+    <mxGraphModel dx="954" dy="657" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
       </root>
     </mxGraphModel>
   </diagram>
