@@ -29,7 +29,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-3" value="主厂：&lt;div style=&quot;font-size: 15px;&quot;&gt;主题架构加工&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;&amp;amp;部分家具生产加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" vertex="1" parent="1">
-          <mxGeometry x="350" y="210" width="140" height="80" as="geometry" />
+          <mxGeometry x="350" y="220" width="140" height="70" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1;fontSize=15;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-4" target="VQa9HlvUjkMTW4Sh-Lix-7">
           <mxGeometry relative="1" as="geometry" />
@@ -70,7 +70,7 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="540" y="340" />
-              <mxPoint x="540" y="260" />
+              <mxPoint x="540" y="250" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -94,8 +94,7 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="780" y="340" />
-              <mxPoint x="780" y="260" />
-              <mxPoint x="750" y="260" />
+              <mxPoint x="780" y="255" />
             </Array>
           </mxGeometry>
         </mxCell>
