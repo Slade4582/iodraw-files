@@ -14,7 +14,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-1" value="G公司按标准输出产品图纸" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="330" y="50" width="180" height="50" as="geometry" />
+          <mxGeometry x="330" y="100" width="180" height="50" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-2" target="VQa9HlvUjkMTW4Sh-Lix-5">
           <mxGeometry relative="1" as="geometry" />
