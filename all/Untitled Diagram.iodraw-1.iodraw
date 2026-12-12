@@ -205,6 +205,12 @@
         <mxCell id="7NmTSvr7f7DhTYVn9dGf-32" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="540" y="270" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-33" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="420" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-34" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="580" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
