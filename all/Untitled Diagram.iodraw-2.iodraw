@@ -138,7 +138,7 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-9" target="VQa9HlvUjkMTW4Sh-Lix-2">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="80" y="575" />
+              <mxPoint x="80" y="535" />
               <mxPoint x="80" y="260" />
             </Array>
           </mxGeometry>
@@ -163,9 +163,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="480" y="450" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="580" y="740" />
+              <mxPoint x="580" y="700" />
               <mxPoint x="580" y="450" />
-              <mxPoint x="480" y="450" />
             </Array>
           </mxGeometry>
         </mxCell>
