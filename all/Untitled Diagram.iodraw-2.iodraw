@@ -43,7 +43,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-34" value="自检不合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-22">
-          <mxGeometry x="0.1011" y="1" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -51,7 +51,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-37" value="自检合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-28">
-          <mxGeometry x="-0.8402" y="-2" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -67,7 +67,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-35" value="自检不合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-21">
-          <mxGeometry x="0.1069" y="2" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -75,7 +75,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-38" value="自检合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-26">
-          <mxGeometry x="-0.531" y="3" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -91,7 +91,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-36" value="自检不合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-20">
-          <mxGeometry x="0.0963" y="1" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -99,12 +99,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-41" value="自检合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-40">
-          <mxGeometry x="-0.8677" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint y="1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-7" value="自检" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="605" y="320" width="80" height="40" as="geometry" />
+          <mxGeometry x="610" y="320" width="80" height="40" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-8" target="VQa9HlvUjkMTW4Sh-Lix-9">
           <mxGeometry relative="1" as="geometry" />
@@ -115,26 +115,26 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-9" target="VQa9HlvUjkMTW4Sh-Lix-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="800" y="575" />
+              <mxPoint x="800" y="580" />
               <mxPoint x="800" y="260" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-51" value="质检不合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-23">
-          <mxGeometry x="-0.5883" y="-3" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-9" target="VQa9HlvUjkMTW4Sh-Lix-2">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="80" y="575" />
+              <mxPoint x="80" y="580" />
               <mxPoint x="80" y="260" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-52" value="质检不合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-24">
-          <mxGeometry x="-0.4004" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -142,15 +142,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-50" value="质检合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-44">
-          <mxGeometry x="-0.1597" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-9" value="成品质检" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="550" width="80" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-12" target="VQa9HlvUjkMTW4Sh-Lix-8">
+        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-12">
           <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="490" as="targetPoint" />
             <Array as="points">
               <mxPoint x="580" y="790" />
               <mxPoint x="580" y="490" />
@@ -158,7 +159,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-53" value="抽检不合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-25">
-          <mxGeometry x="-0.0354" y="-1" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -166,7 +167,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-47" value="抽检合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-33">
-          <mxGeometry x="-0.0556" relative="1" as="geometry">
+          <mxGeometry relative="1" as="geometry">
             <mxPoint y="1" as="offset" />
           </mxGeometry>
         </mxCell>
