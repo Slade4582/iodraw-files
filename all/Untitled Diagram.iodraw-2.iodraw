@@ -50,6 +50,11 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-5" target="VQa9HlvUjkMTW4Sh-Lix-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-37" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-28">
+          <mxGeometry x="-0.8402" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-5" value="自检" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="130" y="390" width="80" height="40" as="geometry" />
         </mxCell>
@@ -80,7 +85,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-36" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-20">
+        <mxCell id="VQa9HlvUjkMTW4Sh-Lix-36" value="自检不合格" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-20">
           <mxGeometry x="0.0963" y="1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
