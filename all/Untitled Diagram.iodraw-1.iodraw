@@ -199,24 +199,6 @@
         <mxCell id="7NmTSvr7f7DhTYVn9dGf-23" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="90" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-24" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="305" y="270" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-25" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="320" y="430" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-26" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="550" y="260" width="80" height="80" as="geometry" />
-        </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-27" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="730" y="180" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-28" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="730" y="280" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-29" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="930" y="280" width="120" height="60" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
