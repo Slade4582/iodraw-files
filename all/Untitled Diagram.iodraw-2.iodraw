@@ -13,6 +13,11 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontStyle=1;fontSize=15;" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-1" target="VQa9HlvUjkMTW4Sh-Lix-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="_FwQvD8s60yp_n7snV5c-19" value="按需启用，部分产品无此环节;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="VQa9HlvUjkMTW4Sh-Lix-15">
+          <mxGeometry x="0.343" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontStyle=1;fontSize=15;" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-1" target="VQa9HlvUjkMTW4Sh-Lix-4" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
