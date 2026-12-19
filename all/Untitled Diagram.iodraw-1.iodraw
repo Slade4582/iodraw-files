@@ -193,34 +193,34 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-22" value="主厂：&lt;div&gt;主体架构加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-22" value="主厂：&lt;div&gt;主体架构加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="60" y="270" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-23" value="原料及物料采购&lt;div&gt;木材开料+烘干、五金、漆料&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-23" value="原料及物料采购&lt;div&gt;木材开料+烘干、五金、漆料&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="320" y="90" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-31" value="外协喷涂厂：&lt;div&gt;涂装加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-31" value="外协喷涂厂：&lt;div&gt;涂装加工&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="300" y="270" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-32" value="家庭作坊/小微外协：&lt;div&gt;小配件、五金分装&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-32" value="家庭作坊/小微外协：&lt;div&gt;小配件、五金分装&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="540" y="270" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-33" value="半成品齐套核验" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-33" value="半成品齐套核验" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="340" y="420" width="140" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-34" value="总装工序" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-34" value="总装工序" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="320" y="580" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-35" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-35" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="590" y="580" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-36" value="成品质检" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-36" value="成品质检" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="320" y="720" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-37" value="成品包装" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-37" value="成品包装" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="320" y="850" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="7NmTSvr7f7DhTYVn9dGf-38" value="跨境出货发运" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="7NmTSvr7f7DhTYVn9dGf-38" value="跨境出货发运" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="320" y="980" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
