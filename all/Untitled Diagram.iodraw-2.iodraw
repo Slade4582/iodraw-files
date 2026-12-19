@@ -177,7 +177,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="_FwQvD8s60yp_n7snV5c-26" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="_FwQvD8s60yp_n7snV5c-24">
+        <mxCell id="_FwQvD8s60yp_n7snV5c-26" value="&lt;b&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;不合格&lt;/font&gt;&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="_FwQvD8s60yp_n7snV5c-24">
           <mxGeometry x="0.1554" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
