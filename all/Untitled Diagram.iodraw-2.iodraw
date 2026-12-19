@@ -155,10 +155,10 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-12" value="G公司抽检" style="rhombus;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
-          <mxGeometry x="360" y="510" width="120" height="60" as="geometry" />
+          <mxGeometry x="360" y="590" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-13" value="交付至G公司" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
-          <mxGeometry x="360" y="620" width="120" height="40" as="geometry" />
+          <mxGeometry x="360" y="690" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="_FwQvD8s60yp_n7snV5c-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="540" y="420" width="120" height="60" as="geometry" />
