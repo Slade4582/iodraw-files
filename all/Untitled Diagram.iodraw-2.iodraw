@@ -119,8 +119,10 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-7" value="自检" style="rhombus;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
           <mxGeometry x="605" y="320" width="80" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="_FwQvD8s60yp_n7snV5c-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-8" target="_FwQvD8s60yp_n7snV5c-1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="_FwQvD8s60yp_n7snV5c-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VQa9HlvUjkMTW4Sh-Lix-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="517" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-8" value="主厂供应商：&lt;div style=&quot;font-size: 15px;&quot;&gt;汇总后总装&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
           <mxGeometry x="360" y="430" width="120" height="50" as="geometry" />
@@ -160,11 +162,10 @@
         <mxCell id="VQa9HlvUjkMTW4Sh-Lix-13" value="交付至G公司" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=15;" parent="1" vertex="1">
           <mxGeometry x="360" y="690" width="120" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="_FwQvD8s60yp_n7snV5c-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_FwQvD8s60yp_n7snV5c-1" target="VQa9HlvUjkMTW4Sh-Lix-12">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="_FwQvD8s60yp_n7snV5c-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="360" y="520" width="120" height="40" as="geometry" />
+        <mxCell id="_FwQvD8s60yp_n7snV5c-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="VQa9HlvUjkMTW4Sh-Lix-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="557" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
